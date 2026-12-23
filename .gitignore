@@ -1,0 +1,23 @@
+# Private configuration
+.env
+.env.*
+!.env.example
+
+# ROM files
+roms/
+*.nes
+*.sfc
+*.smc
+*.gba
+*.gb
+*.gbc
+*.z64
+*.n64
+
+# Python files
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+.DS_Store

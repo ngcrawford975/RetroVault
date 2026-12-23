@@ -1,0 +1,13 @@
+services:
+  retrovault:
+    build: .
+    container_name: retrovault
+    restart: unless-stopped
+    ports:
+      - "8088:8080"
+    environment:
+      - RETROVAULT_PASSWORD=${RETROVAULT_PASSWORD:?Set RETROVAULT_PASSWORD in .env}
+      - SECRET_KEY=${SECRET_KEY:?Set SECRET_KEY in .env}
+      - MAX_UPLOAD_MB=512
+    volumes:
+      - ./roms:/roms
